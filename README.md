@@ -1,6 +1,6 @@
 # The Data Hub — RESTful API Server
 
-A RESTful Blog API built with Node.js and Express.js as part of Prodesk IT Internship — Sprint 09.
+A RESTful Blog API built with Node.js and Express.js.
 
 ## Overview
 
